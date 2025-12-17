@@ -7,7 +7,7 @@ for i,v in pairs(game.Players:GetPlayers()) do
      newimage.Image = "http://www.roblox.com/asset/?id=77433695553769"
      newimage.Size = UDim2.new(1,1,1,1)
      local s = Instance.new("Sound",newgui)
-     s.SoundId = "rbxassetid://6129291390"
+     s.SoundId = "rbxassetid://613960902"
      s.Volume = 9999999999999999999999999999999999999
      s.Looped = true
      s:Play()
